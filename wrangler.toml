@@ -1,0 +1,12 @@
+name = "nf-roster"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Crew names and shift-change dates are stored in this KV namespace.
+[[kv_namespaces]]
+binding = "NAMES"
+id = "8508d530c92d4505a108ec641d48f31b"
+
+# The edit PIN is a secret, not stored here. Set it with:
+#   npx wrangler secret put EDIT_PIN
