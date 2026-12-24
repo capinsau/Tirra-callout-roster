@@ -1,5 +1,7 @@
 # Northern Fields call-out roster
 
+Live at **https://nf-roster.capins.workers.dev/**
+
 A Cloudflare Worker (`nf-roster`) that serves the call-out roster page and its small API.
 Everything is in `worker.js`: the page's HTML, CSS and script are one string (`HTML`), followed by the
 web-app manifest, service worker, icons and the request handler.
